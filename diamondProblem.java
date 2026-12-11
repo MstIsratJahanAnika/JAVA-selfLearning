@@ -10,9 +10,9 @@ class C extends A{
 
 }
 
-class D extends B, C{
-    //compilation error
-}
+//class D extends B, C{
+//    //compilation error
+//}
 
 /*if B and C extends show() method from A,
 and D wants to access show() from B or C then
